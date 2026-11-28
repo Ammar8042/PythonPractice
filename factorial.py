@@ -9,3 +9,4 @@ def factorial(n):
 
 if __name__ == "__main__":
   factorial(6)
+# output : 720
